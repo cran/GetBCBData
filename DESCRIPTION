@@ -2,14 +2,16 @@ Package: GetBCBData
 Type: Package
 Title: Imports Datasets from BCB (Central Bank of Brazil) using Its
         Official API
-Version: 0.9.5
+Version: 0.9.6
 Authors@R: person("Marcelo", "Perlin", email = "marceloperlin@gmail.com", role = c("aut", "cre"))
 Maintainer: Marcelo Perlin <marceloperlin@gmail.com>
-Description: Downloads and organizes datasets using BCB's API <https://www.bcb.gov.br/>. Offers options for caching with the 'memoise' package and
-    , multicore/multisession with 'furrr' and format of output data (long/wide). 
+Description: Downloads and organizes datasets using BCB's official OData API
+    <https://www3.bcb.gov.br/sgspub/rest/swagger-ui/index.html>. Offers options
+    for caching with the 'memoise' package, multicore/multisession with 'furrr',
+    and format of output data (long/wide).
 Depends: R (>= 3.3.0)
 Imports: curl, dplyr, future, furrr, jsonlite, memoise, purrr, cli,
-        parallelly, xml2
+        parallelly
 License: GPL-2
 BugReports: https://github.com/msperlin/GetBCBData/issues
 URL: https://github.com/msperlin/GetBCBData/
@@ -18,7 +20,7 @@ Suggests: knitr, rmarkdown, testthat (>= 3.0.0), ggplot2
 Encoding: UTF-8
 Config/testthat/edition: 3
 NeedsCompilation: no
-Packaged: 2026-10-05 10:06:33 UTC; msperlin
+Packaged: 2026-12-15 16:33:56 UTC; msperlin
 Author: Marcelo Perlin [aut, cre]
 Repository: CRAN
-Date/Publication: 2026-10-05 10:30:02 UTC
+Date/Publication: 2026-12-16 11:30:17 UTC
